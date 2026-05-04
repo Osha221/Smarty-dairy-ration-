@@ -1,0 +1,6 @@
+{
+  "name": "Smart Dairy Ration",
+  "description": "تطبيق متكامل لتكوين علائق الأبقار والجاموس بناءً على معايير NRC و INRA، يدعم تحديث الأسعار بالذكاء الاصطناعي للسوق المصري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
